@@ -1,0 +1,1 @@
+java -jar geyser-standalone.jar

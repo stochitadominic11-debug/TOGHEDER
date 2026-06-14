@@ -1,0 +1,9 @@
+[17:46:50.788 main/INFO] Loading extensions...
+[17:46:50.792 main/INFO] Loaded 0 extension(s)
+[17:46:51.632 main/INFO] ******************************************
+[17:46:51.632 main/INFO] 
+[17:46:51.632 main/INFO] Loading Geyser version 2.10.1-b1165 (git-master-a09c335)
+[17:46:51.633 main/INFO] 
+[17:46:51.633 main/INFO] ******************************************
+[17:46:53.440 GeyserServer-2-1/INFO] Started Geyser on UDP port 19132
+[17:46:53.452 main/INFO] Done (1.82s)! Run /geyser help for help!
